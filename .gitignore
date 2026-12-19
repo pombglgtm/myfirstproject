@@ -1,0 +1,42 @@
+# ============================================================
+# 通用安全 .gitignore（后续确定具体语言后可继续补充）
+# ============================================================
+
+# 敏感配置与密钥（切勿上传到 GitHub）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*.json
+*credentials*.json
+
+# 操作系统临时文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 编辑器与 IDE 个人配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志与常见缓存目录
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# 常见依赖与构建产物（防误传大目录）
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+out/
+target/
